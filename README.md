@@ -1,7 +1,11 @@
-- 👋 Hi, I’m Jovic P. Recomendable
-- 👀 I’m interested in Front End Development, Backend Development, and Database Programming and Database Administration
-- 🌱 I’m currently learning Master in Information Technology Majoring Cybersecurity.
-- 💞️ I’m looking to collaborate on Online Communities, Collaborate Platforms, Freelance Platforms, Open source Contributions, Online Coding Platform and Start a Project.
+# 👋 Hi, I'm Jovic P. Recomendable
+
+- 🎓 Master of Information Technology (Cybersecurity)
+- 👨‍🏫 IT Trainer and Technology Educator
+- 💻 Cloud Computing, Windows Server, Networking and Cybersecurity
+- 🚀 DevOps, Software Development and Database Management
+- 🤝 Passionate about technical education and open-source collaboration
+- 📍 Auckland, New Zealand
 - 📫 How to reach me: jovic.recomendable@gmail.com
 
 <!---
